@@ -13,7 +13,9 @@ Collection of ideas for the FreeFlarum development. Please edit/add!
   - French
 - Other localizations. For example, Chinese may have specific requirements. For example, URI transposing, search using utf-8, login using phone number instead of email, etc. 
 
-# Technical debt (anything that improves development speed and quality)
+# Technical debt
+
+_anything that improves development speed and quality_
 - Remove current single server scaling limit
 - Better code readability for sections:
   - ...
