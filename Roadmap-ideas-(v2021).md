@@ -9,6 +9,7 @@ Collection of ideas for the FreeFlarum development. Please edit/add!
 - Bonus points for people who donate
   - Forums with higher points appear higher on the forum list.
   - This means that points are added to the rank - sort by rank.
+  - People who donate over a certain amount of money (20€?) will be able to use the local storage option in FoF Upload for easier file sharing, with a set file limit (eg. 6 MB?)
 - Faster forums for non-European Flarum users.
   - China
   - US 
@@ -28,6 +29,9 @@ Collection of ideas for the FreeFlarum development. Please edit/add!
   - Deal with malicious data (detect if it really is a Flarum database, trim unused data, check for malware or malicious data, etc.)
   - If the implementation will be too complicated or barely possible, we might leave this feature out.
 - New forums have preconfigured Facebook, Google, Twitter and/or Discord social auth (is it even possible? - many services require terms of service and privacy policy URLs, which should be forum-specific)
+- Extended forum settings:
+  - Ability to choose between none, strict or lax (default) samesite cookies - current option disallows people to login to FreeFlarum forums from an iFrame
+  - Extension specific settings (type of sitemap, whether or not to allow local file upload - see donation part, etc.)
 
 # Technical debt
 
