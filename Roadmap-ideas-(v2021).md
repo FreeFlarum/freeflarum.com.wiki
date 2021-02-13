@@ -32,6 +32,8 @@ Collection of ideas for the FreeFlarum development.
 - Extended forum settings:
   - Ability to choose between none, strict or lax (default) samesite cookies - current option disallows people to login to FreeFlarum forums from an iFrame
   - Extension specific settings (type of sitemap, whether or not to allow local file upload - see donation part, etc.)
+- Ability to setup a test forums - test forums are purged once every week
+- Ability to choose from forum templates during registration
 
 # Technical debt
 
