@@ -1,4 +1,4 @@
-Collection of ideas for the FreeFlarum development. Please edit/add!
+Collection of ideas for the FreeFlarum development.
 
 # Features
 - Forum directory/listing
